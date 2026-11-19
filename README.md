@@ -6,7 +6,7 @@ A blazing-fast terminal file manager written in Rust, compatible with
 [yazi](https://github.com/sxyazi/yazi): the same UI, keymap, config format and
 Lua plugin API — **6–14× faster to start, ~7× lighter on memory, and an order of
 magnitude faster on huge directories** — plus deep full-text search inside your
-documents (PDF, DOCX, code, text).
+documents (PDF, DOCX, code, text)
 
 If you know yazi you already know Wisp: same three-column layout, same keys,
 same popups. It reads your existing `~/.config/yazi/` theme, keymap, openers and
