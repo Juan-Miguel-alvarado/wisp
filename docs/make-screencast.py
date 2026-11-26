@@ -259,7 +259,7 @@ def main() -> None:
     subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
          "-i", str(work / "frames.txt"),
-         "-vf", "fps=20,split[a][b];[a]palettegen=stats_mode=diff[p];"
+         "-fps_mode", "vfr", "-vf", "split[a][b];[a]palettegen=stats_mode=diff[p];"
                 "[b][p]paletteuse=dither=none:diff_mode=rectangle",
          a.out],
         check=True,
