@@ -20,6 +20,7 @@ crates/core   wisp-core — full-text indexing + BM25 search engine (library, no
 crates/cli    wisp      — the file manager + `index`/`query`/`stats` commands
   preset/     yazi's default yazi.toml / keymap.toml / theme (MIT), our built-in defaults
 scripts/      bench.py (startup benchmark vs. yazi), screen.py (render a TUI to text)
+docs/         screencast.gif (the README demo) and make-screencast.py, which records it
 ```
 
 The file manager lives in `crates/cli/src`:
@@ -61,6 +62,15 @@ cargo fmt --all
 python3 scripts/bench.py --dir /some/dir --marker some-file -- target/release/wisp
 python3 scripts/bench.py --dir /some/dir --marker some-file -- yazi
 python3 scripts/screen.py --dir . --keys 'jl' -- "$PWD/target/release/wisp"
+```
+
+After a visible UI change, re-record the README screencast. It drives a real
+session on a copy of the repo (`git archive HEAD`) under a throwaway `$HOME`, so
+commit first. It needs `pip install pyte pillow`, `ffmpeg` and JetBrainsMono
+Nerd Font Mono:
+
+```bash
+cargo build --release && python3 docs/make-screencast.py
 ```
 
 ## Before you open a PR

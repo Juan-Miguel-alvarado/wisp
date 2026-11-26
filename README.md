@@ -18,6 +18,12 @@ wisp            # open the file manager in the current directory
 wisp ~/photos   # …or somewhere else (pass a file to reveal it)
 ```
 
+![Wisp: browsing with live previews, a maximised preview, incremental find, spot, and content search](docs/screencast.gif)
+
+<sub>A real session, recorded from the release binary with
+[`docs/make-screencast.py`](docs/make-screencast.py): keystrokes go into a
+pseudo-terminal and every screen Wisp draws is captured, with no editing.</sub>
+
 ---
 
 ## How much faster
